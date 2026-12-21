@@ -9,7 +9,7 @@ dependencies = [
     "celery==5.7.0",
     "celery-types==0.26.0",
     "colorlog==6.12.0",
-    "dj_database_url==3.1.2",
+    "dj_database_url==3.2.0",
     "Django==6.1.4",
     "django-axes[ipware]==9.1.0",
     "django-cors-headers==4.9.0",
