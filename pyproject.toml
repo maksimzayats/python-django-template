@@ -23,7 +23,7 @@ dependencies = [
     "gunicorn==27.0.1",
     "psycopg==3.3.11",
     "pyjwt==2.15.1",
-    "python-dotenv==1.2.4",
+    "python-dotenv==1.2.5",
     "pytz==2026.6",
     "redis==8.2.1",
     "sentry-sdk==2.75.0",
